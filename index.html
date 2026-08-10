@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beyblade Roguelike Demo</title>
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #090b14;
+      color: #eee;
+      font-family: Inter, system-ui, sans-serif;
+    }
+
+    #ui {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      padding: 14px 16px;
+      max-width: 320px;
+      background: rgba(8, 11, 22, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      line-height: 1.6;
+      font-size: 13px;
+    }
+
+    #ui strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    #stats {
+      margin-top: 8px;
+      font-family: monospace;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <div id="ui">
+    <strong>Beyblade Roguelike</strong>
+    <div>Space = spin boost · G = grow top · Arrow keys = tilt · R = reset</div>
+    <div id="stats">Loading world...</div>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
